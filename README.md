@@ -2,7 +2,10 @@
  This project demonstrate a basic Git workflow
 
  features
-  -Git branches
+  -Gi-Git branches
+  -Git commits
+  -Git merge
+t branches
   -Git commits 
   -Git merge
 
@@ -14,4 +17,5 @@
 
   -Added Git workflow practice
   -learned branching
-# git-workflow-project
+# git-workflow-projec
+t
