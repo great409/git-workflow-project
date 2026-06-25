@@ -8,3 +8,9 @@
 
 
   Banky
+
+
+  Development updates
+
+  -Added Git workflow practice
+  -learned branching
