@@ -18,4 +18,19 @@ t branches
   -Added Git workflow practice
   -learned branching
 # git-workflow-projec
-t
+
+
+
+
+Git practice project
+
+
+ Thus repository was created to practice Git and Github 
+
+
+
+  contents
+  -source files
+  -README documentation
+
+
